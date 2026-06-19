@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Section</title>
+    <style>
+/* Reset some default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container for the entire help section */
+.help-section {
+    text-align: center;
+    max-width: 1200px;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+/* Title of the help section */
+.help-section h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.help-section p {
+    font-size: 1.2em;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+/* Flex container for the six boxes */
+.boxes-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Styling for each box */
+.box {
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.box h2 {
+    font-size: 1.5em;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.box p {
+    font-size: 1em;
+    color: #555555;
+}
+
+/* Hover effects for each box */
+.box:hover {
+    background-color: #e2e2e2;
+    transform: scale(1.05);
+}
+
+/* Custom colors for each box */
+.order { background-color: #ffe6e6; }
+.shopping { background-color: #e6f7ff; }
+.account { background-color: #f7f6e6; }
+.payment { background-color: #f2ffe6; }
+.sell { background-color: #f0e6ff; }
+.others { background-color: #fff0e6; }
+
+/* Mobile responsive design */
+@media screen and (max-width: 768px) {
+    .boxes-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .boxes-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+<body>
+
+    <div class="help-section">
+        <h1>Help Section</h1>
+        <p>Explore the following topics to find answers to your questions. Click on a box to navigate to relevant information.</p>
+        
+        <div class="boxes-container">
+            <div class="box order">
+                <h2>Order Related</h2>
+                <p>Find answers related to order status, delivery, returns, and cancellations.</p>
+            </div>
+
+            <div class="box shopping">
+                <h2>Shopping Options</h2>
+                <p>Browse information about product categories, searching for items, wishlist, and discounts.</p>
+            </div>
+
+            <div class="box account">
+                <h2>BloomBeauty Account</h2>
+                <p>Learn about managing your BloomBeauty account, privacy settings, account recovery, and subscriptions.</p>
+            </div>
+
+            <div class="box payment">
+                <h2>Payment Options</h2>
+                <p>Explore payment methods, billing issues, refunds, and secure payment processing.</p>
+            </div>
+
+            <div class="box sell">
+                <h2>Sell on Bloom</h2>
+                <p>Discover how to become a seller, manage your listings, shipping guidelines, and commissions.</p>
+            </div>
+
+            <div class="box others">
+                <h2>Others</h2>
+                <p>For any other queries or concerns, find miscellaneous topics or contact support.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Cards</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200vh;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 800px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            transition: transform 0.3s ease;
+            
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        .tag {
+            display: inline-block;
+            background: #eee;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+        .button {
+            display: block;
+            background: #ff2f92;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="1st gift card.jpg" alt="Valentine Image">
+            <div class="card-content">
+                <h3>Happy Valentine’s Day!</h3>
+                <span class="tag">Valentines</span>
+                <p>Send a Little Extra Love This Valentine's Day.</p>
+                <a href="#" class="button">SEND</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="2nd gift card.jpg" alt="Valentine Image">
+            <div class="card-content">
+                <h3>Happy Valentine’s Day!</h3>
+                <span class="tag">Valentines</span>
+                <p>Shop Your Heart Out!</p>
+                <a href="#" class="button">SEND</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="3rd gift card.png" alt="Partner in Crime">
+            <div class="card-content">
+                <h3>Valentine's Day</h3>
+                <span class="tag">Someone Special</span>
+                <p>You Deserve Something Special, too!</p>
+                <a href="#" class="button">SEND</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="4th gift card.jpeg" alt="Valentine Image">
+            <div class="card-content">
+                <h3>Valentine's Day</h3>
+                <span class="tag">Someone Special</span>
+                <p>Give the Gift They Deserve.</p>
+                <a href="#" class="button">SEND</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

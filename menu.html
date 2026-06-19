@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Menu</title>
+    <style>
+/* Reset some default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+
+/* Styling for the Menu link */
+.banner-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.2em;
+    color: #333333;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.banner-link .icon {
+    margin-right: 10px;
+}
+
+/* Container for the dropdown menu */
+.menu-container {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+    display: none;  /* Initially hidden */
+    position: absolute;
+    top: 40px;  /* Position it below the menu */
+    left: 0;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    width: 200px;
+    z-index: 10;
+}
+
+.dropdown-menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.dropdown-menu ul li {
+    padding: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown-menu ul li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu ul li a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 1em;
+}
+
+.dropdown-menu ul li a:hover {
+    color: #007bff;
+}
+
+/* Show dropdown when hovering over the menu link */
+.menu-container:hover .dropdown-menu {
+    display: block;
+}
+
+/* Mobile responsive adjustments */
+@media screen and (max-width: 480px) {
+    .banner-link {
+        font-size: 1em;
+    }
+}
+
+</style>
+</head>
+<body>
+
+    <!-- Menu Link with Dropdown -->
+    <div class="menu-container">
+        <a href="#" class="banner-link"><i class="icon">🖂</i> Menu</a>
+        <div class="dropdown-menu">
+            <ul>
+                <li><a href="#">Order Related</a></li>
+                <li><a href="#">Shopping Options</a></li>
+                <li><a href="#">BloomBeauty Account</a></li>
+                <li><a href="#">Payment Options</a></li>
+                <li><a href="#">Sell on Bloom</a></li>
+                <li><a href="#">Others</a></li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>

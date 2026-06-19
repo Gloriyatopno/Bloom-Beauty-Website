@@ -1,0 +1,717 @@
+<!--part 1-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beauty Bonanza</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ECFFDC;
+    }
+
+    .banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-image: url("pngtree-womens-accessory-bag-with-makeup-pattern-on-white-background-vector-png-image_40105812.JPG"); /* Replace with actual image URL */
+      
+      padding: 10px 20px;
+      color: black;
+      overflow: hidden;
+    }
+
+    .banner-left {
+      flex: 1;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .banner-text {
+      font-weight: bold;
+      display: inline-block;
+      animation: marquee 10s linear infinite;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(100%); }
+      to { transform: translateX(-100%); }
+    }
+
+    .banner-right {
+      display: flex;
+      gap: 10px;
+    }
+
+    .banner-link {
+      text-decoration: none;
+      background-color: green;
+      color: white;
+      font-size: 14px;
+      padding: 8px 12px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: background-color 0.3s;
+    }
+
+    .banner-link:hover {
+      background-color: darkgreen;
+    }
+
+    .icon {
+      font-size: 16px;
+    }
+
+    @media (max-width: 600px) {
+      .banner {
+        flex-direction: column;
+        text-align: center;
+      }
+      .banner-right {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <div class="banner-left">
+      <span class="banner-text">Flat 20% off 🚀 on all your favorite organic products💥</span>
+    </div>
+    <div class="banner-right">
+      <a href="about.html" class="banner-link"><i class="icon">📱</i> Get App</a>
+      <a href="gift card.html" class="banner-link"><i class="icon">💳</i> Gift Card</a>
+      <a href="menu.html" class="banner-link"><i class="icon">🖂</i> Menu</a>
+      <a href="help.html" class="banner-link"><i class="icon">❓</i> Help</a>
+    </div>
+  </div>
+</body>
+</html>
+
+
+<!--part 2-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomBeauty - Header</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #ffffff;
+      font-family: Arial, sans-serif;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      border-top: 1px solid #060606;
+      border-bottom: 1px solid #060606;
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .search-bar input {
+      padding: 8px 12px;
+      border: 1px solid #b4b40d;
+      border-radius: 5px;
+      outline: none;
+      font-size: 15px;
+      width: 220px;
+    }
+
+    .search-bar input::placeholder {
+      color: #555;
+    }
+
+    .search-bar button {
+      position: absolute;
+      right: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      color: #888;
+    }
+
+    .search-bar button:hover {
+      color: #333;
+    }
+
+    .logo {
+      font-family: 'Times New Roman', Times, serif;
+      font-style: oblique;
+      font-size: 24px;
+      font-weight: bold;
+      border: 1px solid rgb(3, 63, 13);
+      padding: 5px 10px;
+      border-radius: 11px;
+      color: #030303;
+    }
+
+    .elite {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 14px;
+      color: gold;
+      font-weight: bold;
+      border: 1px solid gold;
+      padding: 4px 8px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .elite:hover {
+      background: rgba(255, 215, 0, 0.2);
+    }
+
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 20px;
+    }
+
+    .icons span {
+      cursor: pointer;
+      color: #276e07;
+      transition: color 0.3s ease;
+    }
+
+    .icons span:hover {
+      color: #0c6b3f;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="search-bar">
+      <input type="text" placeholder="Looking for something?">
+      <button title="Search">🔍</button>
+    </div>
+    <div class="logo">BloomBeauty</div>
+    
+    <div class="elite" title="Exclusive Deals">Premium Offers✨</div>
+    
+    <div class="icons">
+      <a href="wishlist.html"><span title="Wishlist">❤️</span></a>
+      <a href="order.html"><span title="Cart">🛒</span></a>
+    </div>
+  </div>
+</body>
+</html>
+
+<!--3rd part-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category Navigation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            text-align: center;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color: #b4b40d;
+            padding: 10px;
+            gap: 10px;
+        }
+
+        .nav-button {
+            background-color: #fbfbfb;
+            border: 1px solid #000000;
+            padding: 8px 15px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        .nav-button:hover {
+            background-color: #556B2F;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .dropdown-container {
+            display: none;
+            background: white;
+            padding: 20px;
+            border: 1px solid #e9f3ff;
+            width: 80%;
+            max-width: 500px;
+            margin: 20px auto;
+            text-align: left;
+            position: relative;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: translateY(-10px);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+
+        .dropdown-container h3 {
+            border-bottom: 2px solid #326502;
+            padding-bottom: 5px;
+            color: #276e07;
+        }
+
+        .dropdown-container ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .dropdown-container ul li {
+            padding: 8px 0;
+            cursor: pointer;
+            font-size: 15px;
+            transition: background 0.3s ease;
+        }
+
+        .dropdown-container ul li:hover {
+            background-color: #b4b40d;
+            color: white;
+            padding-left: 10px;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            cursor: pointer;
+            background: red;
+            color: white;
+            border: none;
+            padding: 5px 12px;
+            font-size: 14px;
+            border-radius: 50%;
+            transition: background 0.3s ease;
+        }
+
+        .close-btn:hover {
+            background: darkred;
+        }
+    </style>
+    <script>
+        function showCategory(category) {
+            let options = {
+                'Makeup': {
+                    'Face': ['Primer', 'Concealer', 'Foundation', 'Blush'],
+                    'Eyes': ['Kajal', 'Eyeliner', 'Mascara', 'Eye Shadow'],
+                    'Lips': ['Lipstick', 'Lip Gloss', 'Lip Liner'],
+                    'Tools & Brushes': ['Face Brush', 'Eye Brush', 'Sponges']
+                },
+                'Skin': {
+                    'Cleansers': ['Face Wash', 'Scrubs', 'Toners'],
+                    'Moisturizers': ['Day Cream', 'Night Cream', 'Serums'],
+                    'Sun Care': ['Sunscreen', 'After Sun Care']
+                },
+                'Hair': {
+                    'Shampoo & Conditioners': ['Shampoo', 'Conditioner'],
+                    'Styling': ['Hair Gel', 'Hair Spray'],
+                    'Treatments': ['Hair Oil', 'Hair Mask']
+                },
+                'Bath & Body': {
+                    'Bath': ['Body Wash', 'Soap'],
+                    'Body Care': ['Lotion', 'Scrubs'],
+                    'Fragrance': ['Deodorant', 'Perfume']
+                }
+            };
+            
+            let display = document.getElementById("dropdown-container");
+            display.innerHTML = `<button class='close-btn' onclick='closeDropdown()'>X</button><h3>${category}</h3>`;
+            
+            let subcategories = options[category];
+            for (let sub in subcategories) {
+                let itemList = subcategories[sub].map(item => `<li>${item}</li>`).join('');
+                display.innerHTML += `<h4>${sub}</h4><ul>${itemList}</ul>`;
+            }
+            
+            display.style.display = "block";
+            setTimeout(() => {
+                display.style.opacity = "1";
+                display.style.transform = "translateY(0)";
+            }, 10);
+        }
+
+        function closeDropdown() {
+            let display = document.getElementById("dropdown-container");
+            display.style.opacity = "0";
+            display.style.transform = "translateY(-10px)";
+            setTimeout(() => {
+                display.style.display = "none";
+            }, 300);
+        }
+    </script>
+</head>
+<body>
+    <div class="navbar">
+        <button class="nav-button" onclick="showCategory('Makeup')">Makeup</button>
+        <button class="nav-button" onclick="showCategory('Skin')">Skin</button>
+        <button class="nav-button" onclick="showCategory('Hair')">Hair</button>
+        <button class="nav-button" onclick="showCategory('Bath & Body')">Bath & Body</button>
+    </div>
+    <div id="dropdown-container" class="dropdown-container"></div>
+</body>
+</html>
+
+<!--4th part-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Shipping Banner</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .shipping-banner {
+            width: 100%;
+            background: linear-gradient(to right, #556B2F, #000000);
+            color: white;
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 10px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            position: relative;
+        }
+        .scrolling-text {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 10s linear infinite;
+        }
+        @keyframes marquee {
+            from {
+                transform: translateX(100%);
+            }
+            to {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="shipping-banner">
+    <div class="scrolling-text">
+        FREE SHIPPING ON ORDER ABOVE ₹1000 &nbsp;&nbsp;&nbsp; FREE SHIPPING ON ORDER ABOVE ₹1000 &nbsp;&nbsp;&nbsp; FREE SHIPPING ON ORDER ABOVE ₹1000
+    </div>
+</div>
+</body>
+</html>
+
+<!--5th part-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Banner</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .banner-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+        }
+        .banner-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .overlay-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 36px;
+            font-weight: bold;
+            background: rgba(92, 91, 91, 0.474);
+            padding: 10px 20px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="banner-container">
+    <video class="banner-video" autoplay muted loop>
+        <source src="WhatsApp Video 2025-02-03 at 18.15.03_08e26f54.mp4" type="video/mp4">
+    </video>
+    <div class="overlay-text">Exclusive!!!</div>
+</div>
+
+</body>
+</html>
+
+<!--6th part-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .product-title {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .price {
+            font-size: 16px;
+            color: #e60023;
+            font-weight: bold;
+        }
+
+        .rating {
+            color: gold;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgb(75, 165, 245);
+            color: white;
+            padding: 5px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .bestseller {
+            background: green;}
+        .Exclusive {
+                background: rgb(187, 15, 15);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="product-card">
+        <div class="badge Exclusive">EXCLUSIVE</div>
+        <div class="product-image">
+            <a href="product 0.html"><img src="product 0.webp" alt="scrub"></a>
+        </div>
+        <div class="product-title">Hazelnut face scrub mask</div>
+        <div class="price">₹750</div>
+        <div class="rating">⭐⭐⭐⭐⭐ (500)</div>
+    </div>
+
+    <div class="product-card">
+         <div class="product-image">
+           <a href="product 1.html"> <img src="product1.avif" alt="Cream"></a>
+        </div>
+        <div class="product-title">Lotus Vitamin C Day Cream</div>S
+        <div class="price">₹355</div>
+        <div class="rating">⭐⭐⭐⭐ (320)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="badge">FEATURED</div>
+        <div class="product-image">
+            <img src="product 2.avif" alt="Cream">
+        </div>
+        <div class="product-title">Bio-essence Bio-Snail Repair & Smooth Cream</div>
+        <div class="price">₹824</div>
+        <div class="rating">⭐⭐⭐⭐⭐ (800)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="product 3.avif" alt="Serums">
+        </div>
+        <div class="product-title">Lotus Vitamin C Face Serum</div>
+        <div class="price">₹477</div>
+        <div class="rating">⭐⭐⭐⭐ (400)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="product 4.avif" alt="Lipstick">
+        </div>
+        <div class="product-title">Mamaearth moisture lock matte Lipstick</div>
+        <div class="price">₹491</div>
+        <div class="rating">⭐⭐⭐⭐⭐ (900)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="badge bestseller">BESTSELLER</div>
+        <div class="product-image">
+            <img src="product 6.avif" alt="Shampoo">
+        </div>
+        <div class="product-title">Mamaearth Onion Shampoo for Anti Hair Fall & Hair Growth with Onion Oil & Plant Keratin 1 Ltr</div>
+        <div class="price">₹779</div>
+        <div class="rating">⭐⭐⭐⭐⭐ (600)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="product 7.avif" alt="Lotion">
+        </div>
+        <div class="product-title">Lotus Professional Phyto-Rx Rejuvina Herbcomplex Protective Lotion SPF 15</div>
+        <div class="price">₹419</div>
+        <div class="rating">⭐⭐⭐⭐ (900)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="badge bestseller">BESTSELLER</div>
+        <div class="product-image">
+            <img src="product 8.avif" alt="Serum">
+        </div>
+        <div class="product-title">Pilgrim 3% Redensyl & 4% Anagain Advanced Hair Growth Serum</div>
+        <div class="price">₹957</div>
+        <div class="rating">⭐⭐⭐⭐ (900)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="product 10.avif" alt="Oil">
+        </div>
+        <div class="product-title">Organic Harvest Extra Virgin Organic Coconut Oil</div>
+        <div class="price">₹310</div>
+        <div class="rating">⭐⭐⭐⭐ (400)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="badge bestseller">BESTSELLER</div>
+        <div class="product-image">
+            <img src="product 11.avif" alt="Lipstick">
+        </div>
+        <div class="product-title">Organic Harvest Moisture Matte Lipstick</div>
+        <div class="price">₹480</div>
+        <div class="rating">⭐⭐⭐ (200)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="product 12.avif" alt="Lipstick">
+        </div>
+        <div class="product-title">Just Herbs Ayurvedic Matte Lipstick</div>
+        <div class="price">₹374</div>
+        <div class="rating">⭐⭐⭐ (400)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="product 13.avif" alt="Lipstick">
+        </div>
+        <div class="product-title">Just Herbs Ayurvedic Rose Lip Scrub for Dark-Dry & Chapped Lips</div>
+        <div class="price">₹237</div>
+        <div class="rating">⭐⭐⭐⭐ (600)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="badge">FEATURED</div>
+        <div class="product-image">
+            <img src="product 14.avif" alt="Serum">
+        </div>
+        <div class="product-title">Plum 10% Niacinamide Brightening Face Serum With Rice Water & Ferment </div>
+        <div class="price">₹722</div>
+        <div class="rating">⭐⭐⭐⭐ (500)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="badge bestseller">BESTSELLER</div>
+        <div class="product-image">
+            <img src="product 15.avif" alt="Serum">
+        </div>
+        <div class="product-title">Plum Mandarin & 15% Vitamin C Glow Face Serum Dermat </div>
+        <div class="price">₹672</div>
+        <div class="rating">⭐⭐⭐⭐ (900)</div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="product 9.avif" alt="Moisturizer">
+        </div>
+        <div class="product-title">Dr. Sheth's Ceramide & Vitamin C Oil - Free Moisturizer to Hydrate, Brighten Skin</div>
+        <div class="price">₹297</div>
+        <div class="rating">⭐⭐⭐⭐ (800)</div>
+    </div>
+</body>
+</html>
+
+
